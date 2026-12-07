@@ -10,8 +10,7 @@
 }
 html,body{min-height:100%;background:#000!important;background-image:none!important;color:#fff!important;color-scheme:dark!important}
 body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important}
-body:before{opacity:.45!important;filter:none!important}
-body:after{filter:none!important}
+body:before,body:after{display:none!important;filter:none!important}
 #app,#app .main,.sw-page,.sw,.home-shell,.home-footer{background-color:transparent!important;color:#fff!important}
 h1,h2,h3,h4,h5,h6,.admin-heading h1,.section-heading h2,.section-heading h3,
 .auth-hero h1,.hero h1,.qr-intro h1{color:#fff!important;-webkit-text-fill-color:#fff!important}
@@ -85,10 +84,6 @@ td,th{border-color:#333!important}
  box-shadow:none!important
 }
 .btn:hover,.button:hover,.primary-btn:hover{filter:brightness(1.08)!important}
-.status,.status-badge,.pill,.badge,.sw-badge,.sw-live-badge,.sw-lock-badge,
-.msg,.msg.err,.notice,.banner,.nav-tag,.hero-kicker,.gateway-kicker,
-.section-kicker,.admin-security-badge,.requestbox,.student-toast,
-#studentid-refresh-toast{background-image:initial}
 .live-dot,.nav-dot,.gateway-kicker-dot,.sw-live-dot,.profile-chip .status-dot{
  background:#39e3b2!important;box-shadow:0 0 7px #39e3b2,0 0 16px #39e3b266!important;
  animation:statusPulse 1.8s ease-in-out infinite!important
