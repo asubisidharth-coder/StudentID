@@ -1,190 +1,116 @@
-/* StudentID — strict monochrome design system
-   Shared by every public page. Loaded last so page-level legacy styles cannot
-   reintroduce colour. Presentation-only: no application behaviour is changed. */
+/* StudentID Dark + Colourful theme
+   Keep the original brand accents, gradients, status colours and illustrations.
+   Only the canvas/surfaces are darkened and normal text is made readable. */
 :root{
-  color-scheme:dark!important;
-  --bg:#000!important;--panel:#111!important;--line:#333!important;
-  --cyan:#fff!important;--blue:#aaa!important;--text:#f2f2f2!important;
-  --muted:#a3a3a3!important;
-  --home-cyan:#fff!important;--home-blue:#aaa!important;
+ color-scheme:dark!important;
+ --bg:#000!important;--panel:#111!important;--line:#333!important;
+ --text:#fff!important;--muted:#b8c1cc!important;
+ --sid-canvas:#000!important;--sid-surface:#111!important;
+ --sid-soft:#181818!important;--sid-text:#fff!important;--sid-muted:#b8c1cc!important;
 }
-html{min-height:100%;background:#000!important;color-scheme:dark!important}
-body{min-height:100vh!important;background:#000!important;background-image:none!important;color:#e8e8e8!important}
-body:before,body:after{background:none!important;display:none!important;animation:none!important}
-*,*::before,*::after{accent-color:#bdbdbd}
-h1,h2,h3,h4,h5,h6,.hero h1,.gateway-heading h1,.auth-hero h1,.admin-heading h1,.qr-intro h1{
- color:#f5f5f5!important;-webkit-text-fill-color:#f5f5f5!important;
- background:none!important;background-image:none!important;text-shadow:none!important
-}
-p,li,label,span,small,strong,b,em,.muted,.hint,.note,.small,.hero-copy,.gateway-heading p,.gateway-intro p{
- text-shadow:none!important
-}
-.muted,.hint,.note,.small,small,.hero-copy,.gateway-heading p,.gateway-intro p,
-.portal-card p,.choice small,.gateway-foot,.auth-security-note,.admin-login-security-note{
- color:#aaa!important;-webkit-text-fill-color:#aaa!important
-}
-a,.brand em,.notice,.section-kicker,.gateway-kicker,.hero-kicker,.portal-action,.benefit b{
- color:#ddd!important;-webkit-text-fill-color:#ddd!important;background-image:none!important
-}
+html,body{min-height:100%;background:#000!important;background-image:none!important;color:#fff!important;color-scheme:dark!important}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important}
+body:before{opacity:.45!important;filter:none!important}
+body:after{filter:none!important}
+#app,#app .main,.sw-page,.sw,.home-shell,.home-footer{background-color:transparent!important;color:#fff!important}
+h1,h2,h3,h4,h5,h6,.admin-heading h1,.section-heading h2,.section-heading h3,
+.auth-hero h1,.hero h1,.qr-intro h1{color:#fff!important;-webkit-text-fill-color:#fff!important}
+p,label,.muted,.hint,.note,.small,.section-heading p,.hero-copy,.gateway-heading p,
+.gateway-intro p,.field small,.metric-card small,.metric-label,.sw-muted,
+.sw-page p,.sw-page small,.qr-muted,.qr-intro p{color:#c2c7cf!important;-webkit-text-fill-color:#c2c7cf!important}
 .card,.panel,.modalbox,.drawer,.admin-panel,.metric-card,.quick-card,.analytics-card,
-.attendance-stat,.attendance-panel,.sw-tile,.sw-panel,.request-review-card,
-.request-summary-card,.college-entry,.csv-export-dialog,.admin-qr-dialog,
-.password-help-dialog,.auth-result-card,.admin-auth-dialog,.dev-contact-dialog,
-.loginbox,.student-auth-card,.qr-card,.qr-stat,.portal-card,.choice,.hero,
-.notice-gateway,.gateway-rules,.gateway-assurances,.developer-contact,
-.developer-contact.compact,.document-mode-panel,.gateway-intro,.gateway-consent{
- background:#101010!important;background-image:none!important;color:#e5e5e5!important;
- border-color:#333!important;box-shadow:none!important;backdrop-filter:none!important
+.attendance-stat,.attendance-panel,.sw-panel,.sw-tile,.sw-stat,.sw-empty,.sw-row,
+.sw-identity-fact,.request-review-card,.request-summary-card,.college-entry,
+.csv-export-dialog,.admin-qr-dialog,.password-help-dialog,.auth-result-card,
+.registration-success-card,.admin-auth-dialog,.dev-contact-dialog,.loginbox,
+.student-auth-card,.qr-card,.qr-panel,.qr-stat,.qr-result,.portal-card,.choice,
+.hero,.notice-gateway,.developer-contact,.developer-contact.compact,
+.document-mode-panel,.gateway-intro,.gateway-consent,.id-card-art,.id-token-row,
+.sw-identity-card,.sw-activation-panel,.sw-activation-status{
+ background-color:#111!important;background-image:none!important;color:#fff!important;
+ border-color:#353535!important;box-shadow:0 8px 28px #0008!important;backdrop-filter:none!important
 }
-.gateway-rules{padding:0!important;list-style:none!important}
-.gateway-rules li,.gateway-assurances span{
- background:#191919!important;background-image:none!important;color:#ddd!important;
- border:1px solid #383838!important;border-radius:12px!important;
+#app .side{background:#080808!important;color:#fff!important;border-right:1px solid #292929!important}
+#app .side .navtitle,#app .side .sidefoot{color:#b9c0ca!important}
+#app .side .nav a,#app .side .nav button{color:#e8edf5!important}
+#app .side .nav a.active,#app .side .nav button.active{
+ color:#39e3b2!important;border-color:#39e3b2!important;
+ background:linear-gradient(90deg,#39e3b21b,#ffffff08)!important;
+ box-shadow:inset 3px 0 #39e3b2,0 0 16px #39e3b21a!important
 }
-.gateway-rules li:before,.gateway-rules li:after{color:#ddd!important;background:none!important;box-shadow:none!important}
-.gateway-assurances{display:flex!important;flex-wrap:wrap!important;gap:8px!important;padding:0!important}
-.gateway-assurances span{display:inline-flex!important;align-items:center!important;padding:8px 12px!important}
-.gateway-kicker,.hero-kicker,.nav-tag,.pill,.badge,.sw-badge,.nav-count,
-.admin-security-badge,.gateway-assurances span,.profile-chip,.requestbox,
-.student-toast,#studentid-refresh-toast{
- background:#181818!important;background-image:none!important;color:#ddd!important;
- border:1px solid #414141!important;box-shadow:none!important
+#app .top,#app .admin-topbar,.topbar,.home-nav,.home-footer,.admin-heading,
+.admin-section,.section-heading{background:transparent!important;border-color:#333!important}
+#app .metric-card,#app .quick-card,#app .analytics-card,#app .activity-item,
+#app .report-card,#app .attendance-panel,#app .request-summary-card,
+#app .admin-team-panel,#app .request,#app .queue-item,#app .admin-list>*,
+#app .admin-management-list-item,#app .college-entry,#app .student-record-card{
+ background:#111!important;background-image:none!important;color:#fff!important;
+ border-color:#383838!important;box-shadow:0 8px 26px #0007!important
 }
-.btn,.gateway-continue,.admin-login-submit,.admin-qr-fab,.verify-stamp,
-.auth-submit-row .btn,.actions .btn:not(.secondary){
- background:#e5e5e5!important;background-image:none!important;color:#050505!important;
- -webkit-text-fill-color:#050505!important;border:1px solid #f0f0f0!important;
- box-shadow:none!important;text-shadow:none!important
-}
-.btn:hover,.gateway-continue:hover,.admin-login-submit:hover{
- background:#fff!important;color:#000!important;transform:translateY(-1px)!important;box-shadow:none!important
-}
-.btn.secondary,.tabs button,.registration-tab,.admin-return,.admin-dashboard-back,
-.portal-arrow,.close,.password-help-close,.dev-contact-modal .dev-modal-close,
-.forgot-password-link,.password-toggle,.admin-password-toggle,.admin-forgot-link,
-.auth-home-arrow{
- background:#191919!important;background-image:none!important;color:#eee!important;
- -webkit-text-fill-color:#eee!important;border:1px solid #444!important;box-shadow:none!important
-}
-.tabs button.active,.registration-tab.active,.nav a.active,.nav button.active{
- background:#dedede!important;color:#050505!important;-webkit-text-fill-color:#050505!important;
- border-color:#fff!important
+#app .metric-card .metric,#app .metric-card .metric-label,
+#app .metric-card b,#app .metric-card strong,#app .activity-item b,
+#app .activity-item strong,#app .quick-card b,#app .quick-card span,
+#app .request b,#app .student-record-card h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#app .metric-card small,#app .activity-item small,#app .quick-card p,
+#app .section-heading p{color:#b8c1cc!important;-webkit-text-fill-color:#b8c1cc!important}
+#app .metric-card .metric-icon,#app .activity-mark,#app .admin-team-count{
+ background:#202832!important;color:#fff!important;border-color:#3c4a5a!important
 }
 input,textarea,select,.admin-toolbar input,.admin-toolbar select{
- color:#f2f2f2!important;background:#080808!important;background-image:none!important;
- border:1px solid #444!important;box-shadow:none!important
+ background:#090909!important;color:#fff!important;border:1px solid #484848!important;
+ box-shadow:none!important;color-scheme:dark!important
 }
-input::placeholder,textarea::placeholder{color:#777!important;-webkit-text-fill-color:#777!important}
+input::placeholder,textarea::placeholder{color:#929ba7!important;-webkit-text-fill-color:#929ba7!important}
 input:focus,textarea:focus,select:focus{
- border-color:#aaa!important;outline:2px solid #ffffff20!important;outline-offset:1px!important;
+ border-color:#55bfff!important;outline:2px solid #55bfff26!important;
+ outline-offset:1px!important;box-shadow:0 0 0 3px #55bfff18!important
+}
+input[type=checkbox],input[type=radio]{accent-color:#39e3b2!important}
+.student-password-wrap,.admin-password-wrap{background:#090909!important;border-color:#484848!important}
+.student-password-wrap input,.admin-password-wrap input{background:transparent!important}
+table,.tablewrap{background:#090909!important;color:#fff!important}
+th{background:#191919!important;color:#fff!important}
+td,th{border-color:#333!important}
+.gateway-rules li,.gateway-assurances span{
+ background:#191919!important;color:#f2f2f2!important;border-color:#383838!important
+}
+.gateway-rules li:before,.gateway-rules li:after{color:#39e3b2!important}
+.gateway-assurances{background:transparent!important}
+.profile-chip{background:#171717!important;color:#fff!important;border-color:#444!important}
+.btn,.btn.secondary,.btn.danger,.button,.primary-btn,
+.tabs button,.tabs button.active,.registration-tab,.registration-tab.active,
+.forgot-password-link,.password-toggle,.admin-password-toggle,.admin-forgot-link,
+.close,.portal-arrow,.admin-return,.admin-dashboard-back{
+ /* Preserve each control's existing brand background, border and accent colour. */
  box-shadow:none!important
 }
-input[type=checkbox],input[type=radio]{accent-color:#ddd!important}
-.student-password-wrap,.admin-password-wrap{background:#080808!important;border-color:#444!important}
-.student-password-wrap input,.admin-password-wrap input{background:transparent!important}
-table,.tablewrap{background:#080808!important;color:#ddd!important}
-th{background:#191919!important;color:#eee!important}
-td,th{border-color:#333!important}
+.btn:hover,.button:hover,.primary-btn:hover{filter:brightness(1.08)!important}
+.status,.status-badge,.pill,.badge,.sw-badge,.sw-live-badge,.sw-lock-badge,
+.msg,.msg.err,.notice,.banner,.nav-tag,.hero-kicker,.gateway-kicker,
+.section-kicker,.admin-security-badge,.requestbox,.student-toast,
+#studentid-refresh-toast{background-image:initial}
+.live-dot,.nav-dot,.gateway-kicker-dot,.sw-live-dot,.profile-chip .status-dot{
+ background:#39e3b2!important;box-shadow:0 0 7px #39e3b2,0 0 16px #39e3b266!important;
+ animation:statusPulse 1.8s ease-in-out infinite!important
+}
+@keyframes statusPulse{50%{box-shadow:0 0 10px #39e3b2,0 0 22px #39e3b288}}
+/* Never desaturate photographs, avatars, brand marks, emojis or SVG icons. */
+img,svg,.brand img,.logo img,.student-auth-brand img,.admin-login-brand img,
+.qr-header img,.profile-chip img,.profile-large,.profile-photo,.profile-photo img,
+.student-profile-photo,.student-profile-photo img,.sw-identity-photo,
+.sw-profile-hero img,.sw-profile-avatar,.auth-avatar,.gateway-icon,
+.student-icon,.avatar-icon,.portal-icon,.metric-icon,.activity-mark,
+.welcome-avatar,.admin-side-icon,#adminPhoto,#drawerPhoto,#chipAvatar img{
+ filter:none!important;-webkit-filter:none!important;opacity:1!important
+}
+svg [fill],svg [stroke]{filter:none!important}
 .drawer-scrim,.modal,.modal-backdrop,.admin-auth-overlay,.auth-result-overlay,
 .registration-success-overlay,.dev-contact-modal{
- background:#000e!important;backdrop-filter:grayscale(1) blur(4px)!important
+ background:#000d!important;backdrop-filter:blur(5px)!important
 }
 .field,.attendance-bulk-row,.attendance-history-row,.activity-item,
-.admin-management-list-item,.college-entry,.request-change-item{border-color:#333!important}
-.profile-chip .avatar-icon,.profile-large .avatar-icon,.auth-avatar,.gateway-icon,
-.student-icon,.avatar-icon,.toast-icon,
-.brand img,.student-auth-brand img,.admin-login-brand img,.logo img,
-.qr-header img,.portal-icon,.metric-icon,.activity-mark,.welcome-avatar{
- filter:grayscale(1)!important;box-shadow:none!important
-}
-svg{filter:grayscale(1)!important}
-svg [fill]:not([fill=none]){fill:currentColor!important}
-svg [stroke]{stroke:currentColor!important}
-.nav-dot,.live-dot,.footer-note i,.gateway-kicker-dot,.sw-live-dot,
-.profile-chip .status-dot,.student-toast .toast-icon{
- background:#aaa!important;box-shadow:none!important;animation:none!important
-}
-.student-toast .toast-icon:before{color:#050505!important}
-.msg,.msg.err,.toast,.toast.err,.notice,.banner,.gateway-rules li,
-.auth-result-card,.registration-success-card,.admin-auth-dialog,
-.request-summary-card,.request-filter,.request-filter.active{
- background:#181818!important;background-image:none!important;color:#ddd!important;
- border-color:#444!important;box-shadow:none!important
-}
-.msg.err,.toast.err{color:#ddd!important;border-color:#666!important}
-.portal-card:before,.hero:before,.hero:after,.portal-card:after{display:none!important}
-::selection{background:#aaa!important;color:#000!important}
-@media(prefers-color-scheme:light){
- html,body{background:#000!important;color:#eee!important;color-scheme:dark!important}
-}
-@media(prefers-reduced-motion:reduce){
- *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-}
-
-
-/* Final-page overrides: admin.html contains later inline component styles. */
-html body #app .metric-card,
-html body #app .quick-card,
-html body #app .analytics-card,
-html body #app .activity-item,
-html body #app .report-card,
-html body #app .attendance-panel,
-html body #app .request-summary-card,
-html body #app .admin-team-panel,
-html body #app .request,
-html body #app .queue-item,
-html body #app .admin-list>*,
-html body #app .admin-management-list-item,
-html body #app .college-entry,
-html body #app .student-record-card {
-  background:#111!important;
-  background-image:none!important;
-  color:#e8e8e8!important;
-  border-color:#353535!important;
-  box-shadow:none!important;
-}
-html body #app .metric-card .metric,
-html body #app .metric-card .metric-label,
-html body #app .metric-card small,
-html body #app .metric-card b,
-html body #app .metric-card strong,
-html body #app .activity-item b,
-html body #app .activity-item strong,
-html body #app .quick-card b,
-html body #app .quick-card span,
-html body #app .request b,
-html body #app .admin-list>*,
-html body #app .student-record-card h3 {
-  color:#e8e8e8!important;
-  -webkit-text-fill-color:#e8e8e8!important;
-}
-html body #app .metric-card .metric-icon,
-html body #app .activity-mark,
-html body #app .admin-team-count {
-  background:#242424!important;
-  color:#eee!important;
-  border-color:#444!important;
-}
-html body #app .metric-card:after {display:none!important}
-html body #app .section-heading p,
-html body #app .metric-card small,
-html body #app .activity-item small,
-html body #app .quick-card p {
-  color:#a6a6a6!important;
-  -webkit-text-fill-color:#a6a6a6!important;
-}
-/* Keep uploaded profile photographs in full colour; only decorative avatars/icons are monochrome. */
-html body img#adminPhoto,
-html body img.profile-large,
-html body #adminChipAvatar img,
-html body #adminSettingsAvatar img,
-html body #chipAvatar img,
-html body .profile-chip img,
-html body img.profile-photo,
-html body .profile-photo img,
-html body img.student-profile-photo,
-html body .student-profile-photo img {
-  filter:none!important;
-  -webkit-filter:none!important;
-  opacity:1!important;
-}
+.admin-management-list-item,.college-entry,.request-change-item{border-color:#353535!important}
+.portal-card:before,.hero:before,.hero:after,.portal-card:after{filter:none!important}
+::selection{background:#3478c8!important;color:#fff!important}
+@media(prefers-color-scheme:light){html,body{background:#000!important;color:#fff!important;color-scheme:dark!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
