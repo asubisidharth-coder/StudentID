@@ -232,3 +232,113 @@ label{color:#454a50!important}
  .portal-grid{grid-template-columns:1fr!important}
  .home-nav{gap:8px!important}
 }
+
+
+/* StudentID Monochrome Dark — pure black / white / grey theme */
+:root{
+ --sid-ink:#050505;--sid-ink-2:#111;--sid-paper:#090909;--sid-canvas:#000;
+ --sid-surface:#101010;--sid-soft:#171717;--sid-line:#333;
+ --sid-muted:#a1a1a1;--sid-text:#f4f4f4;--sid-accent:#fff;
+ --sid-success:#d8d8d8;--sid-danger:#aaa;
+ --sid-shadow:0 8px 28px rgba(0,0,0,.42);
+ color-scheme:dark;
+}
+html,body{background:#000!important;background-color:#000!important;color:#f4f4f4!important}
+body{background-image:none!important}
+body:before,body:after{display:none!important}
+a{color:#e5e5e5!important}
+h1,h2,h3,h4,p,small,label,strong,b{color:inherit}
+.card,.panel,.modalbox,.drawer,.sw-panel,.sw-tile,.sw-stat,.sw-empty,.sw-row,.sw-identity-fact,.admin-panel,.metric-card,.quick-card,.analytics-card,.attendance-panel,.report-card,.activity-item,.request-summary-card,.admin-team-panel,.qr-card,.qr-panel,.qr-stat,.qr-result,.hero,.portal-card,.benefit{
+ background:#101010!important;color:#f2f2f2!important;border:1px solid #303030!important;box-shadow:var(--sid-shadow)!important
+}
+input,textarea,select{background:#111!important;color:#f5f5f5!important;border:1px solid #444!important;color-scheme:dark}
+input::placeholder,textarea::placeholder{color:#858585!important}
+input:focus,textarea:focus,select:focus{border-color:#aaa!important;box-shadow:0 0 0 3px #ffffff16!important}
+label,.muted,.hint,.sw-muted,.qr-intro p,.qr-muted{color:#aaa!important}
+button,.btn,.button,.primary-btn{background:#f1f1f1!important;color:#080808!important;border:1px solid #f1f1f1!important;box-shadow:none!important}
+button:hover,.btn:hover,.button:hover,.primary-btn:hover{background:#d0d0d0!important;color:#000!important}
+.btn.secondary,.secondary,.btn.outline,.admin-return{background:#171717!important;color:#eee!important;border:1px solid #444!important}
+.btn.danger,.danger{background:#292929!important;color:#fff!important;border-color:#555!important}
+.badge,.pill,.status,.status-badge,.sw-badge,.sw-lock-badge,.sw-live-badge{background:#252525!important;color:#eee!important;border:1px solid #494949!important;box-shadow:none!important}
+.hidden{display:none!important}
+/* Public landing */
+.home-shell{color:#f3f3f3!important}
+.home-nav{background:#090909!important;border:1px solid #333!important;box-shadow:var(--sid-shadow)!important}
+.home-nav a,.home-nav .nav-link{color:#eee!important}
+.nav-tag,.hero-kicker,.portal-icon{background:#202020!important;color:#eee!important;border:1px solid #414141!important;box-shadow:none!important}
+.nav-dot,.hero-kicker span{background:#ddd!important;box-shadow:none!important}
+.hero,.portal-card,.benefit{background:#101010!important;color:#f3f3f3!important;border-color:#333!important}
+.hero:before,.hero:after{display:none!important}
+.hero h1,.hero-copy h1,.portal-card strong,.benefit h3{color:#fff!important}
+.hero p,.benefit p,.portal-card small{color:#aaa!important}
+.portal-card:hover,.benefit:hover{border-color:#777!important}
+.home-footer{border-color:#333!important;color:#999!important}
+/* Student portal */
+.sw,.sw-page{background:transparent!important;color:#f2f2f2!important}
+.sw-head,.sw-back-float,.notice-gateway,.auth-result-card,.registration-success-card,.password-help-dialog{background:#101010!important;color:#f2f2f2!important;border:1px solid #333!important;box-shadow:var(--sid-shadow)!important}
+.sw-page h1,.sw-page h2,.sw-page h3,.sw-tile strong,.sw-stat strong,.auth-result-card h2,.registration-success-card h2,.password-help-dialog h2{color:#f5f5f5!important}
+.sw-profile-hero,.sw-identity-card,.id-card-art{background:#151515!important;color:#f5f5f5!important;border:1px solid #444!important;box-shadow:none!important}
+.sw-identity-name,.sw-identity-meta,.sw-identity-college,.id-card-foot,.id-details p,.id-details b{color:#eee!important}
+.sw-identity-photo,.sw-identity-avatar,.sw-profile-avatar{border-color:#555!important;box-shadow:none!important}
+.gateway-kicker,.gateway-intro p,.gateway-rules li,.gateway-consent label{color:#bbb!important}
+.gateway-assurances span,.gateway-rules li,.id-token-row{background:#191919!important;color:#ddd!important;border-color:#393939!important}
+.id-token-row small,.id-token-row code,.id-help{color:#ccc!important}
+.sw-row{border-color:#333!important}
+.sw-empty{background:#151515!important;color:#bbb!important;border-color:#555!important}
+.sw-activation-panel{background:#111!important;border-color:#444!important}
+.sw-activation-status{background:#1a1a1a!important;border-color:#3c3c3c!important;color:#eee!important}
+.auth-avatar,.gateway-icon,.student-icon{background:#252525!important;color:#eee!important;box-shadow:none!important}
+/* Admin portal */
+#app,#app .main{background:#000!important;color:#f2f2f2!important}
+#app .side{background:#080808!important;color:#fff!important;border-right:1px solid #292929!important}
+#app .side .logo img{filter:grayscale(1) brightness(0) invert(1)!important}
+#app .side .logo,#app .side .logo *{color:#fff!important}
+#app .side .navtitle{color:#999!important}
+#app .side .nav a,#app .side .nav button{color:#c9c9c9!important}
+#app .side .nav a:hover,#app .side .nav button:hover,#app .side .nav a.active,#app .side .nav button.active{background:#292929!important;color:#fff!important;border-color:#444!important}
+#app .side .sidefoot{border-color:#333!important;color:#aaa!important}
+#app .admin-side-profile{background:#171717!important;border-color:#383838!important}
+#app .admin-side-profile b,#app .admin-side-profile small{color:#eee!important}
+#app .admin-side-icon,#app .metric-icon{background:#292929!important;color:#eee!important}
+#app .main{color:#f2f2f2!important}
+#app .top{border-color:#333!important}
+#app .admin-eyebrow,#app .admin-heading p,#app .section-kicker{color:#aaa!important}
+#app .live-dot{background:#ddd!important;box-shadow:none!important}
+#app .section-heading h2,#app .section-heading h3,#app .admin-page h1,#app .admin-page h2,#app .admin-page h3,#app .metric,#app .metric-label,#app .metric-card small{color:#f3f3f3!important}
+#app .admin-list>*,#app .admin-management-list-item,#app .request,#app .queue-item,#app .student-record-card{background:#151515!important;color:#eee!important;border-color:#383838!important}
+#app .student-record-card h3,#app .student-card-main b{color:#f3f3f3!important}
+#app .student-card-photo,#app .student-fallback{border-color:#555!important;box-shadow:none!important}
+#app .tablewrap{border-color:#333!important}
+#app .tablewrap table,#app table{background:#101010!important;color:#eee!important}
+#app table th{background:#202020!important;color:#eee!important}
+#app table td,#app table th{border-color:#333!important}
+#app .admin-page input,#app .admin-page select,#app .admin-page textarea{background:#111!important;color:#f5f5f5!important}
+#app .modal{background:#000c!important}
+#app .modalbox,#app .admin-auth-dialog{background:#111!important;color:#f2f2f2!important;border:1px solid #444!important}
+#app .admin-auth-dialog h2,#app .admin-auth-dialog p{color:#eee!important}
+#app .admin-auth-mark.success,#app .admin-auth-mark.error{color:#eee!important;background:#252525!important;box-shadow:none!important}
+#app .notice{background:#1c1c1c!important;color:#ddd!important;border-color:#444!important}
+/* QR verification */
+.wrap{color:#f2f2f2!important}
+.qr-header,.qr-stat,.qr-panel,.qr-result,.qr-card{background:#101010!important;color:#eee!important;border-color:#333!important;box-shadow:var(--sid-shadow)!important}
+.qr-intro h1,.qr-stat strong,.student-result-head h3,.student-fields .field b,.history-item b{color:#f4f4f4!important}
+.qr-stat small,.student-result-head p,.verify-stamp,.student-fields .field small,.history-item small{color:#aaa!important}
+.method-tab{background:#191919!important;color:#ddd!important;border:1px solid #444!important}
+.method-tab.active{background:#eee!important;color:#080808!important;border-color:#eee!important;box-shadow:none!important}
+.scan-stage{background:#090909!important;border:1px solid #444!important;color:#eee!important}
+.scan-stage:before{border-color:#555!important}
+.scan-stage.is-scanning:after{background:#eee!important;box-shadow:none!important}
+.scan-placeholder,.scan-placeholder b,.scan-placeholder .scan-icon{color:#eee!important}
+.upload-zone{background:#151515!important;border-color:#555!important;color:#eee!important}
+.upload-zone.drag-over{background:#222!important;border-color:#aaa!important;box-shadow:0 0 0 3px #fff1!important}
+.photo{border-color:#555!important}
+.student-fields .field,.history-item{background:#171717!important;border-color:#383838!important;color:#eee!important}
+.history-status{background:#292929!important;color:#eee!important}
+.result-empty,.history-empty{color:#aaa!important}
+/* Toasts and developer contact */
+.student-toast,.developer-contact,.dev-contact-dialog{background:#111!important;color:#eee!important;border-color:#444!important;box-shadow:var(--sid-shadow)!important}
+.student-toast b,.developer-contact h3,.dev-contact-dialog h3{color:#fff!important}
+.student-toast p,.developer-contact p,.developer-contact .dev-details{color:#bbb!important}
+.dev-contact-chip{background:#222!important;color:#eee!important;border-color:#444!important}
+:focus-visible{outline:2px solid #ddd!important;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
