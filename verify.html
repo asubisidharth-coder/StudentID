@@ -235,8 +235,7 @@ table{color:#20344d!important}th{color:#45698f!important}th,td{border-bottom-col
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 </style>
-  <link rel="stylesheet" href="graphite.css?v=3">
-  </head><body>
+</head><body>
 <main class="wrap">
   <header class="qr-header">
     <a class="admin-return" id="adminReturn" href="admin.html#overview"><span aria-hidden="true">←</span> Back to Admin Dashboard</a>
@@ -329,5 +328,5 @@ $("clearHistory").addEventListener("click",()=>{scanHistory=[];$("scanCount").te
 const params=new URLSearchParams(location.search);$("adminReturn").hidden=params.get("from")!=="admin";const initial=params.get("token");if(initial){$("tokenInput").value=initial;setMethod("token");verify(initial)}
 window.addEventListener("pagehide",()=>{if(scanner?.isScanning)scanner.stop().catch(()=>{})});
 </script>
-<link rel="stylesheet" href="monochrome.css?v=3">
+<link rel="stylesheet" href="monochrome.css?v=5">
 </body></html>
