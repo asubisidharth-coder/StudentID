@@ -167,3 +167,196 @@ html body .sw-page p,html body .sw-page small,
 html body #app .metric-card small,html body #app .section-heading p{
  color:#b8c1cc!important;-webkit-text-fill-color:#b8c1cc!important;
 }
+
+
+/* StudentID dark + blue visual system — final component-level overrides */
+:root{
+ --sid-bg:#000;--sid-surface:#101722;--sid-surface-2:#151f2c;
+ --sid-blue:#2878d0;--sid-blue-bright:#42a5ff;--sid-white:#f7fbff;
+ --sid-muted:#b7c5d5;--sid-border:#29394c;--sid-green:#39e3b2;
+}
+html,html body{background:#000!important;color:#f7fbff!important;color-scheme:dark!important}
+html body #app,html body #app .main,html body #app .admin-page,
+html body main.home-shell,html body .home-shell{
+ background-color:#000!important;color:#f7fbff!important;
+}
+html body #app .admin-page.card,
+html body #app .admin-page.admin-section.card,
+html body #app .admin-page.admin-tool-section,
+html body #app .admin-page .admin-panel,
+html body #app .admin-page .card,
+html body #app .admin-page form.card,
+html body #app .admin-page .panel,
+html body #app .admin-page .report-card,
+html body #app .admin-page .request-summary-card,
+html body #app .admin-page .registration-metric,
+html body #app .admin-page .metric-card,
+html body #app .admin-page .quick-card,
+html body #app .admin-page .analytics-card,
+html body #app .admin-page .attendance-panel,
+html body #app .admin-page .activity-item,
+html body #app .admin-page .admin-team-panel,
+html body #app .admin-page .admin-list> *,
+html body #app .admin-page .admin-management-list-item,
+html body #app .admin-page .request,
+html body #app .admin-page .queue-item,
+html body #app .admin-page .college-entry,
+html body #app .admin-page .student-record-card,
+html body #app .admin-page .support-ticket,
+html body #app .admin-page .announcement-card,
+html body #app .admin-page .attendance-card{
+ background:#101722!important;background-image:none!important;
+ color:#f7fbff!important;border:1px solid #29394c!important;
+ box-shadow:0 12px 32px #0009!important;
+}
+html body #app .admin-page .section-heading h1,
+html body #app .admin-page .section-heading h2,
+html body #app .admin-page .section-heading h3,
+html body #app .admin-page h1,html body #app .admin-page h2,
+html body #app .admin-page h3,html body #app .admin-page h4,
+html body #app .admin-page label,
+html body #app .admin-page strong,
+html body #app .admin-page b,
+html body #app .admin-page .metric,
+html body #app .admin-page .metric-label{
+ color:#f7fbff!important;-webkit-text-fill-color:#f7fbff!important;
+}
+html body #app .admin-page p,
+html body #app .admin-page small,
+html body #app .admin-page .muted,
+html body #app .admin-page .hint,
+html body #app .admin-page .table-footnote,
+html body #app .admin-page .section-heading p{
+ color:#b7c5d5!important;-webkit-text-fill-color:#b7c5d5!important;
+}
+html body #app .admin-page input,
+html body #app .admin-page textarea,
+html body #app .admin-page select,
+html body #app .admin-page .admin-toolbar input,
+html body #app .admin-page .admin-toolbar select{
+ background:#080d14!important;color:#f7fbff!important;
+ border:1px solid #35465b!important;box-shadow:none!important;
+ color-scheme:dark!important;
+}
+html body #app .admin-page input::placeholder,
+html body #app .admin-page textarea::placeholder{
+ color:#8999ac!important;-webkit-text-fill-color:#8999ac!important;
+}
+html body #app .admin-page input:focus,
+html body #app .admin-page textarea:focus,
+html body #app .admin-page select:focus{
+ border-color:#42a5ff!important;outline:2px solid #42a5ff30!important;
+}
+html body #app .btn,html body #app button.btn,
+html body #app a.btn,html body #app .button,
+html body #app .primary-btn,html body #app .admin-page button,
+html body #app .admin-page input[type=button],
+html body #app .admin-page input[type=submit]{
+ background:#2878d0!important;background-image:none!important;
+ color:#fff!important;-webkit-text-fill-color:#fff!important;
+ border:1px solid #398ce4!important;box-shadow:0 5px 16px #1458a333!important;
+}
+html body #app .btn.secondary,html body #app button.secondary,
+html body #app .admin-return,html body #app .admin-dashboard-back,
+html body #app .tabs button,html body #app .registration-tab,
+html body #app .request-filter{
+ background:#17283c!important;color:#eaf4ff!important;
+ -webkit-text-fill-color:#eaf4ff!important;border:1px solid #38516e!important;
+}
+html body #app .btn.danger,html body #app button.danger,
+html body #app .admin-page .danger{
+ background:#b9364d!important;color:#fff!important;
+ -webkit-text-fill-color:#fff!important;border-color:#d44a61!important;
+}
+html body #app .btn:hover,html body #app button:hover,
+html body #app .button:hover{filter:brightness(1.12)!important}
+html body #app .nav a,html body #app .nav button{
+ color:#e6f0fb!important;
+}
+html body #app .nav a.active,html body #app .nav button.active,
+html body #app .nav a[aria-current=page]{
+ color:#39e3b2!important;background:#0d2924!important;
+ border-color:#39e3b2!important;box-shadow:0 0 16px #39e3b233!important;
+}
+html body #app .side,html body #app .sidebar{
+ background:#05080d!important;border-color:#243246!important;color:#fff!important;
+}
+html body #app .top,html body #app .admin-topbar{
+ background:#05080d!important;border-color:#26364a!important;color:#fff!important;
+}
+html body #app .notice,html body #app .banner,
+html body #app .info-banner,html body #app .request-notice{
+ background:#10263c!important;color:#cfe8ff!important;
+ border-color:#24527a!important;
+}
+html body #app .section-kicker,html body #app .brand em{
+ color:#62b5ff!important;
+}
+html body #app .badge,html body #app .pill,
+html body #app .queue-pill,html body #app .nav-count{
+ color:#fff!important;
+}
+html body #app .badge.approved,html body #app .status-active,
+html body #app .queue-pill.active{
+ background:#103d30!important;color:#5bf0bc!important;border-color:#258e6d!important;
+}
+html body #app .badge.pending,html body #app .status-pending{
+ background:#493713!important;color:#ffd36a!important;border-color:#8e6b23!important;
+}
+html body #app .badge.rejected,html body #app .status-inactive,
+html body #app .btn.danger{
+ color:#fff!important;
+}
+html body #app .admin-page table,html body #app .admin-page .tablewrap{
+ background:#080d14!important;color:#f7fbff!important;border-color:#29394c!important;
+}
+html body #app .admin-page th{background:#142235!important;color:#b8dcff!important}
+html body #app .admin-page td{background:#0d141e!important;color:#e8f1fb!important;border-color:#29394c!important}
+html body #app .admin-page tr:hover td{background:#15263a!important}
+html body #app .admin-page .student-record-grid>*,
+html body #app .admin-page .student-detail,
+html body #app .admin-page .request-before,
+html body #app .admin-page .request-after,
+html body #app .admin-page .registration-detail-grid>div{
+ background:#0b121c!important;color:#f7fbff!important;border-color:#29394c!important;
+}
+html body #app .admin-page img,html body img,
+html body .brand img,html body .profile-chip img,
+html body .profile-photo,html body .profile-photo img,
+html body .student-profile-photo,html body .student-profile-photo img,
+html body .sw-identity-photo,html body .sw-profile-hero img,
+html body .sw-profile-avatar,html body #adminPhoto,
+html body #drawerPhoto,html body #chipAvatar img{
+ filter:none!important;-webkit-filter:none!important;
+ opacity:1!important;mix-blend-mode:normal!important;
+}
+html body .hero{
+ background:radial-gradient(ellipse at 12% 5%,#0b3150 0,transparent 36%),
+            radial-gradient(ellipse at 92% 95%,#102b4a 0,transparent 34%),
+            #0b0f15!important;
+ border:1px solid #25364b!important;color:#fff!important;
+}
+html body .hero h1{
+ color:#f7fbff!important;-webkit-text-fill-color:#f7fbff!important;
+ text-shadow:0 4px 30px #2878d044!important;
+}
+html body .hero h1 span{
+ color:#66baff!important;-webkit-text-fill-color:#66baff!important;
+}
+html body .hero-copy{color:#c4d3e3!important}
+html body .hero-kicker,html body .nav-tag{
+ color:#a9dcff!important;border-color:#3b83b955!important;
+ background:#0d2236!important;
+}
+html body .portal-card,html body .benefit{
+ background:#101722!important;color:#f7fbff!important;
+ border:1px solid #2b4058!important;
+}
+html body .portal-card h2{color:#fff!important}
+html body .portal-card p{color:#b7c5d5!important}
+html body .portal-action{color:#65c0ff!important}
+html body .portal-icon,html body .portal-arrow{
+ filter:none!important;opacity:1!important;
+}
+html body .home-nav{background:#05080d!important;border-color:#26364a!important}
+html body .brand-wordmark{filter:none!important;opacity:1!important}
