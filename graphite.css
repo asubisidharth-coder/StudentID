@@ -1,0 +1,101 @@
+/* StudentID Graphite Light — shared visual system
+   Presentation-only overrides. Existing IDs, DOM structure, scripts and data flows stay intact. */
+:root{
+ --sid-ink:#242629;--sid-ink-2:#34373b;--sid-paper:#fff;--sid-canvas:#f3f4f5;
+ --sid-surface:#fff;--sid-soft:#f7f8f9;--sid-line:#dfe1e4;--sid-muted:#70757d;
+ --sid-text:#202226;--sid-accent:#34383d;--sid-success:#16834b;--sid-danger:#c43d48;
+ --sid-radius:14px;--sid-shadow:0 5px 18px rgba(25,29,34,.055);
+}
+html{scroll-behavior:smooth}
+body{background:var(--sid-canvas)!important;background-image:none!important;color:var(--sid-text)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important;line-height:1.5}
+body:before,body:after{display:none!important}
+a{color:#30343a}
+h1,h2,h3,h4,strong,b{letter-spacing:-.018em}
+button,.btn{font-family:inherit!important}
+button,.btn,.button,.primary-btn{border-radius:10px!important;box-shadow:none!important;transition:background .16s ease,border-color .16s ease,transform .16s ease!important}
+.btn,.button,.primary-btn{background:var(--sid-ink)!important;border:1px solid var(--sid-ink)!important;color:#fff!important}
+.btn:hover,.button:hover,.primary-btn:hover{background:#41454a!important;border-color:#41454a!important;transform:translateY(-1px)}
+.btn.secondary,.secondary,.btn.outline{background:#fff!important;color:var(--sid-ink)!important;border:1px solid #cfd2d6!important}
+.btn.danger,.danger{background:#b93843!important;border-color:#b93843!important;color:#fff!important}
+input,textarea,select{background:#fff!important;color:#25282c!important;border:1px solid #d6d9dd!important;border-radius:10px!important;box-shadow:none!important}
+input:focus,textarea:focus,select:focus{border-color:#777d85!important;box-shadow:0 0 0 3px rgba(60,65,72,.09)!important;outline:0}
+label{color:#454a50!important}
+.card,.panel,.modalbox,.drawer,.sw-panel,.sw-tile,.sw-stat,.sw-empty,.sw-row,.sw-identity-fact,.admin-panel,.metric-card,.quick-card,.analytics-card,.attendance-panel,.report-card,.activity-item,.request-summary-card,.admin-team-panel,.qr-card,.qr-panel,.qr-stat,.qr-result{
+ background:#fff!important;color:var(--sid-text)!important;border:1px solid var(--sid-line)!important;border-radius:var(--sid-radius)!important;box-shadow:var(--sid-shadow)!important;backdrop-filter:none!important
+}
+.muted,.hint,.sw-muted,.sw-page small,.sw-page p,.qr-intro p,.qr-muted{color:var(--sid-muted)!important}
+.pill,.badge,.status,.status-badge{box-shadow:none!important}
+.hidden{display:none!important}
+/* Public landing */
+.home-shell{max-width:1200px!important}
+.home-nav{background:#fff!important;border:1px solid var(--sid-line)!important;border-radius:14px!important;padding:12px 18px!important;box-shadow:var(--sid-shadow)!important}
+.home-nav a,.home-nav .nav-link{color:#34383d!important}
+.nav-tag,.hero-kicker{background:#f1f2f3!important;color:#454a50!important;border:1px solid var(--sid-line)!important;box-shadow:none!important}
+.nav-dot,.hero-kicker span{background:#555b62!important;box-shadow:none!important}
+.hero,.portal-card,.benefit{background:#fff!important;color:var(--sid-text)!important;border:1px solid var(--sid-line)!important;border-radius:20px!important;box-shadow:var(--sid-shadow)!important;backdrop-filter:none!important}
+.hero:before,.hero:after{display:none!important}
+.hero h1,.hero-copy h1,.portal-card strong{color:#202226!important}
+.hero p,.benefit p,.portal-card small{color:#686e75!important}
+.portal-icon{background:#f0f1f2!important;color:#34383d!important}
+.home-shell .btn,.home-shell button{box-shadow:none!important}
+/* Student portal — preserve existing navigation and workspace behaviour */
+.sw-page{background:transparent!important;color:var(--sid-text)!important}
+.sw-head{background:#fff!important;border:1px solid var(--sid-line)!important;color:#25282c!important;box-shadow:var(--sid-shadow)!important}
+.sw-page h1,.sw-page h2,.sw-page h3,.sw-tile strong,.sw-stat strong{color:#222529!important}
+.sw-back-float{background:#fff!important;color:#292d32!important;border:1px solid var(--sid-line)!important;box-shadow:var(--sid-shadow)!important}
+.sw-profile-hero{background:#f5f6f7!important;border:1px solid var(--sid-line)!important;color:#292d32!important}
+.sw-profile-hero img,.sw-profile-avatar{border-color:#d7dade!important;box-shadow:none!important}
+.auth-avatar,.gateway-icon,.student-icon{background:#eceef0!important;color:#34383d!important;box-shadow:none!important}
+.notice-gateway{background:#fff!important;color:#25282c!important;border:1px solid var(--sid-line)!important;box-shadow:var(--sid-shadow)!important}
+.notice-gateway:before{display:none!important}
+.gateway-kicker,.gateway-intro p,.gateway-rules li,.gateway-consent label{color:#555b62!important}
+.gateway-assurances span{background:#f1f2f3!important;color:#454a50!important;border-color:var(--sid-line)!important}
+.gateway-rules li{background:#f8f9fa!important;border-color:#e5e7e9!important}
+.gateway-consent{border-color:var(--sid-line)!important}
+.auth-result-card,.registration-success-card,.password-help-dialog{background:#fff!important;color:#25282c!important;border:1px solid var(--sid-line)!important;box-shadow:0 14px 42px rgba(20,24,29,.13)!important}
+.auth-result-card h2,.registration-success-card h2,.password-help-dialog h2{color:#222529!important}
+.id-card-art{background:#fff!important;color:#24272b!important;border:1px solid #d8dade!important;box-shadow:none!important}
+.id-card-foot,.id-details p,.id-details b{color:#555b62!important}
+.id-token-row{background:#f6f7f8!important;border-color:#e0e2e5!important}
+.id-token-row small,.id-token-row code,.id-help{color:#555b62!important}
+/* Admin portal */
+#app{color:var(--sid-text)!important}
+#app .shell{background:transparent!important}
+#app .side{background:var(--sid-ink)!important;color:#fff!important;border:0!important;box-shadow:none!important}
+#app .side .logo{color:#fff!important}
+#app .side .navtitle{color:#aeb3b9!important}
+#app .side .nav a,#app .side .nav button{color:#e5e7e9!important;border-radius:9px!important}
+#app .side .nav a:hover,#app .side .nav button:hover,#app .side .nav a.active,#app .side .nav button.active{background:#44484d!important;color:#fff!important}
+#app .side .sidefoot{border-color:#ffffff25!important;color:#c5c8cc!important}
+#app .main{background:transparent!important;color:var(--sid-text)!important}
+#app .top{border-color:var(--sid-line)!important}
+#app .section-heading h2,#app .section-heading h3,#app .admin-page h1,#app .admin-page h2,#app .admin-page h3{color:#24272b!important}
+#app .metric-card .metric,#app .metric-label,#app .metric-card small{color:#30343a!important}
+#app .metric-icon{background:#f0f1f2!important;color:#34383d!important}
+#app .admin-list>*,#app .admin-management-list-item,#app .request,#app .queue-item{background:#f7f8f9!important;color:#292d32!important;border-color:#e1e3e6!important}
+#app .admin-team-count{background:#f0f1f2!important;color:#34383d!important;border-color:#dfe1e4!important}
+#app .tablewrap table{background:#fff!important;color:#25282c!important}
+#app table th{background:#f2f3f4!important;color:#454a50!important}
+#app table td,#app table th{border-color:#e5e7e9!important}
+#app .admin-page input,#app .admin-page select,#app .admin-page textarea{background:#fff!important;color:#25282c!important}
+#app .modal,#app .modalbox{color:#25282c!important}
+#app .notice{background:#f2f4f5!important;color:#4e555c!important;border-color:#dfe2e5!important}
+/* QR verification */
+.qr-intro h1,.qr-stat strong{color:#24272b!important}
+.qr-stat,.qr-panel,.qr-result,.qr-card{background:#fff!important;color:#25282c!important;border-color:var(--sid-line)!important;box-shadow:var(--sid-shadow)!important}
+.qr-stat,.qr-panel{border:1px solid var(--sid-line)!important}
+.method-tab{background:#f5f6f7!important;color:#34383d!important;border:1px solid #dfe1e4!important}
+.method-tab.active{background:#30343a!important;color:#fff!important;border-color:#30343a!important;box-shadow:none!important}
+.scan-stage{background:#f6f7f8!important;border:1px solid #dfe1e4!important;color:#25282c!important}
+.scan-stage:before{display:none!important}
+.qr-result{color:#25282c!important}
+/* Toasts, developer contact, focus and responsive polish */
+.student-toast{background:#fff!important;color:#25282c!important;border:1px solid var(--sid-line)!important;box-shadow:0 12px 34px rgba(20,24,29,.14)!important;backdrop-filter:none!important}
+.student-toast b{color:#24272b!important}.student-toast p{color:#626970!important}
+.developer-contact,.dev-contact-dialog{background:#fff!important;color:#25282c!important;border-color:var(--sid-line)!important;box-shadow:var(--sid-shadow)!important}
+.developer-contact h3,.dev-contact-dialog h3{color:#24272b!important}.developer-contact p,.developer-contact .dev-details{color:#626970!important}
+.dev-contact-chip{background:#f0f1f2!important;color:#34383d!important;border-color:#dfe1e4!important}
+:focus-visible{outline:2px solid #6a7077!important;outline-offset:2px}
+@media(max-width:800px){#app .side{background:var(--sid-ink)!important}}
+@media(max-width:620px){.home-shell{width:min(100% - 24px,1200px)!important}.home-nav{border-radius:12px!important}.card,.panel{border-radius:12px!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
