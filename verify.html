@@ -328,5 +328,5 @@ $("clearHistory").addEventListener("click",()=>{scanHistory=[];$("scanCount").te
 const params=new URLSearchParams(location.search);$("adminReturn").hidden=params.get("from")!=="admin";const initial=params.get("token");if(initial){$("tokenInput").value=initial;setMethod("token");verify(initial)}
 window.addEventListener("pagehide",()=>{if(scanner?.isScanning)scanner.stop().catch(()=>{})});
 </script>
-<link rel="stylesheet" href="monochrome.css?v=6">
+<link rel="stylesheet" href="monochrome.css?v=7">
 </body></html>
