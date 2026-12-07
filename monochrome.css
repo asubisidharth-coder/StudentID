@@ -175,6 +175,7 @@ html body #app .quick-card p {
 }
 /* Keep uploaded profile photographs in full colour; only decorative avatars/icons are monochrome. */
 html body img#adminPhoto,
+html body img.profile-large,
 html body #adminChipAvatar img,
 html body #adminSettingsAvatar img,
 html body #chipAvatar img,
