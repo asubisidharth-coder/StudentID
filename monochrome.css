@@ -91,8 +91,8 @@ td,th{border-color:#333!important}
 }
 .field,.attendance-bulk-row,.attendance-history-row,.activity-item,
 .admin-management-list-item,.college-entry,.request-change-item{border-color:#333!important}
-.profile-chip img,.profile-large,.profile-photo,.auth-avatar,.gateway-icon,
-.student-icon,.avatar-icon,.toast-icon,.student-toast img,
+.profile-chip .avatar-icon,.profile-large .avatar-icon,.auth-avatar,.gateway-icon,
+.student-icon,.avatar-icon,.toast-icon,
 .brand img,.student-auth-brand img,.admin-login-brand img,.logo img,
 .qr-header img,.portal-icon,.metric-icon,.activity-mark,.welcome-avatar{
  filter:grayscale(1)!important;box-shadow:none!important
@@ -119,4 +119,71 @@ svg [stroke]{stroke:currentColor!important}
 }
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+
+/* Final-page overrides: admin.html contains later inline component styles. */
+html body #app .metric-card,
+html body #app .quick-card,
+html body #app .analytics-card,
+html body #app .activity-item,
+html body #app .report-card,
+html body #app .attendance-panel,
+html body #app .request-summary-card,
+html body #app .admin-team-panel,
+html body #app .request,
+html body #app .queue-item,
+html body #app .admin-list>*,
+html body #app .admin-management-list-item,
+html body #app .college-entry,
+html body #app .student-record-card {
+  background:#111!important;
+  background-image:none!important;
+  color:#e8e8e8!important;
+  border-color:#353535!important;
+  box-shadow:none!important;
+}
+html body #app .metric-card .metric,
+html body #app .metric-card .metric-label,
+html body #app .metric-card small,
+html body #app .metric-card b,
+html body #app .metric-card strong,
+html body #app .activity-item b,
+html body #app .activity-item strong,
+html body #app .quick-card b,
+html body #app .quick-card span,
+html body #app .request b,
+html body #app .admin-list>*,
+html body #app .student-record-card h3 {
+  color:#e8e8e8!important;
+  -webkit-text-fill-color:#e8e8e8!important;
+}
+html body #app .metric-card .metric-icon,
+html body #app .activity-mark,
+html body #app .admin-team-count {
+  background:#242424!important;
+  color:#eee!important;
+  border-color:#444!important;
+}
+html body #app .metric-card:after {display:none!important}
+html body #app .section-heading p,
+html body #app .metric-card small,
+html body #app .activity-item small,
+html body #app .quick-card p {
+  color:#a6a6a6!important;
+  -webkit-text-fill-color:#a6a6a6!important;
+}
+/* Keep uploaded profile photographs in full colour; only decorative avatars/icons are monochrome. */
+html body img#adminPhoto,
+html body #adminChipAvatar img,
+html body #adminSettingsAvatar img,
+html body #chipAvatar img,
+html body .profile-chip img,
+html body img.profile-photo,
+html body .profile-photo img,
+html body img.student-profile-photo,
+html body .student-profile-photo img {
+  filter:none!important;
+  -webkit-filter:none!important;
+  opacity:1!important;
 }
